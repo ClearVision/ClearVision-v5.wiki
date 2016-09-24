@@ -24,7 +24,7 @@ I suggest using this tool to pick your colors: http://www.hexcolortool.com
 
 ###2.b) Change background image
 Change the image link to change the background image of the theme.  
-Make sure the link starts with `https://` instead of `http://`  
+Make sure the link starts with `https://` instead of `http://`.  
 (You can use [Imgur](https://imgur.com) if your image hosting service doesnt support HTTPS connections)
 ```
     --background-image: url(https://i.imgur/yourimagehere.png);
