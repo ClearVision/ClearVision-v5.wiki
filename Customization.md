@@ -1,5 +1,5 @@
 ###1. Locate `:root`
-Open the `.theme.css` file you downloaded and locate `:root`.
+Open the `.theme.css` file you downloaded and locate `:root`.  
 It should be at the bottom of the file (or top if you use an old version).
 ```css
 :root {
@@ -12,14 +12,17 @@ It should be at the bottom of the file (or top if you use an old version).
 ---
 
 ###2.a) Change Colors
-Change both color values to change the color accent of the theme.
-You can use this to pick your colors: http://www.hexcolortool.com
+Change both color values to change the color accent of the theme.  
+You can use hex, rgb(a) or hsl(a) color values.  
+I suggest using this tool to pick your colors: http://www.hexcolortool.com
 ```
-    --main-color: #0c39ed;
-    --hover-color: #2548d4;
+    --main-color: #yourmaincolorhere;
+    --hover-color: #yourhovercolorhere;
 ```
 
 ---
 
 ###2.b) Change background image
-Change the image link to change the background image of the theme.
+Change the image link to change the background image of the theme.  
+Make sure the link starts with `https://` instead of `http://`
+(Use [Imgur](https://imgur.com)
