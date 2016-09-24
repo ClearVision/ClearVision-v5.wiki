@@ -1,0 +1,25 @@
+###1. Locate `:root`
+Open the `.theme.css` file you downloaded and locate `:root`.
+It should be at the bottom of the file (or top if you use an old version).
+```css
+:root {
+    --main-color: #2780e6;
+    --hover-color: #1e63b3;
+    --background-image: url(https://cdn.rawgit.com/Zerthox/ClearVision/master/images/sapphire.jpg);
+}
+```
+
+---
+
+###2.a) Change Colors
+Change both color values to change the color accent of the theme.
+You can use this to pick your colors: http://www.hexcolortool.com
+```
+    --main-color: #0c39ed;
+    --hover-color: #2548d4;
+```
+
+---
+
+###2.b) Change background image
+Change the image link to change the background image of the theme.
