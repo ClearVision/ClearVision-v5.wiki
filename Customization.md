@@ -29,3 +29,5 @@ Make sure the link starts with `https://` instead of `http://`
 ```
     --background-image: url(https://i.imgur/yourimagehere.png);
 ```
+
+---
