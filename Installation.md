@@ -20,7 +20,7 @@ Those links automatically download the according theme files.
 Go to the [Latest Github release](https://github.com/Zerthox/ClearVision/releases) and download the theme you want to have.
   
 ####WAY 3: Saving the raw file from Github
-Go to the [theme folder](https://github.com/Zerthox/ClearVision/themes) in the [Github repo](https://github.com/Zerthox/ClearVision), click on the "RAW" button, then right click and hit "Save as..."
+Go to the [theme folder](https://github.com/Zerthox/ClearVision/tree/master/themes) in the [Github repo](https://github.com/Zerthox/ClearVision), click on the "RAW" button, then right click and hit "Save as..."
 
 ---
 
