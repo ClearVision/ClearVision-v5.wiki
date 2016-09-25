@@ -46,6 +46,7 @@ Make sure the theme file is placed in the correct folder and the file extension 
 Now head back to Discord and restart it.  
 *(Instead of restarting the whole programm you can reload using `Ctrl` + `R`)*
 
-Head to the themes tab and check the checkbox next to the theme you just installed!
+Head to the themes tab and check the checkbox next to the theme you just installed!  
+*(Now that you have the theme installed, you can read the [Customization Wiki page](Customization) and customize your theme)*
 
 ---
