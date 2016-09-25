@@ -1,4 +1,4 @@
-###1. Locate `:root`
+###1. Locating `:root`
 Open the `.theme.css` file you downloaded and locate `:root`.  
 It should be at the bottom of the file (or top if you use an old version).
 ```css
@@ -11,7 +11,7 @@ It should be at the bottom of the file (or top if you use an old version).
 
 ---
 
-###2.a) Change Colors
+###2.a) Changing Colors
 Change both color values to change the color accent of the theme.  
 You can use hex, rgb(a) or hsl(a) color values.  
 I suggest using this tool to pick your colors: http://www.hexcolortool.com
@@ -22,7 +22,7 @@ I suggest using this tool to pick your colors: http://www.hexcolortool.com
 
 ---
 
-###2.b) Change background image
+###2.b) Changing the background image
 Change the image link to change the background image of the theme.  
 Make sure the link starts with `https://` instead of `http://`.  
 (You can use [Imgur](https://imgur.com) if your image hosting service doesnt support HTTPS connections)
