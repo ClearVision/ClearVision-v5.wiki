@@ -1,6 +1,6 @@
 ###1. Locating `:root`
 Open the `.theme.css` file you downloaded and locate `:root`.  
-*(If you did not download the theme file yet, visit the [Installation](Installation) Wiki page to learn how to install)*  
+*(If you did not download the theme file yet, visit the [Installation Wiki page](Installation) to learn how to install)*  
 It should be at the bottom of the file (or top if you use an old version).
 ```css
 :root {
