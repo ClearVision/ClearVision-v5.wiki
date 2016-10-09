@@ -12,7 +12,7 @@ If you want to know more about customization, visit the according wiki page: [Cu
 ###ClearVision Discord server
 For *update notificaions* and *theme support* join the official ClearVision Discord server:
 
-**ClearVision Discord server: [Click to join!](https://discord.gg/FtYVPky)**
+**ClearVision Discord server: [Click to join!](https://discord.gg/HmVKer8)**
 
 ---
 
