@@ -5,6 +5,9 @@ In addition to the theme itself there are several smaller and larger mods availa
 | Name | Author | Description | Link |
 |---|---|---|---|
 | Lightify | Zerthox | Makes light version really light<br> (Reverts back to old version) | [Lightify.css](https://github.com/Zerthox/ClearVision/blob/master/mods/Lightify.css) |
+| No Loading Animations | Zerthox | Removes ClearVision start up animations | [NoLoadingAnimations.css](https://github.com/Zerthox/ClearVision/blob/master/mods/NoLoadingAnimations.css) |
+| BlurBG | Zerthox | Blurs app & backdrop background image | [BlurBG.css](https://github.com/Zerthox/ClearVision/blob/master/mods/BlurBG.css) |
+
 ---
 
 ###Submitting mods
