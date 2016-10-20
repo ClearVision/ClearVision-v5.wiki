@@ -4,7 +4,7 @@ In addition to the theme itself there are several smaller and larger mods availa
 ###List of mods
 | Name | Author | Description | Link |
 |---|---|---|---|
-| Lightify | Zerthox | Makes light version really light (Reverts back to old version) | [Lightify.css](https://github.com/Zerthox/ClearVision/blob/master/mods/Lightify.css) |
+| Lightify | Zerthox | Makes light version really light<br> (Reverts back to old version) | [Lightify.css](https://github.com/Zerthox/ClearVision/blob/master/mods/Lightify.css) |
 ---
 
 ###Submitting mods
