@@ -7,6 +7,8 @@ If you have no idea how to install, visit the according wiki page: [Installation
   
 If you want to know more about customization, visit the according wiki page: [Customization](wiki/Customization)
 
+If you want to know more about mods, visit the according wiki page: [Mods](wiki/Mods)
+
 ---
 
 ###ClearVision Discord server
