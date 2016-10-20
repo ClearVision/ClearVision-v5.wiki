@@ -11,8 +11,8 @@ In addition to the theme itself there are several smaller and larger mods availa
 ---
 
 ###Submitting mods
-If you want to *submit new mods*, join the ClearVision Discord server and message an Admin.
-After looking over your CSS it will be uploaded to the mod folder, added to the wiki and you will recieve the `Mod Dev` role.
+If you want to *submit new mods*, join the ClearVision Discord server and message an Admin.    
+After the Admins has looked over your CSS and approved the mod, it will be uploaded to the mod folder, added to the wiki and you will recieve the `Mod Dev` role.
 
 **ClearVision Discord server: [Click to join!](https://discord.gg/HmVKer8)**
 
