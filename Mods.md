@@ -10,7 +10,7 @@ If you want to *submit new mods*, join the ClearVision Discord server:
 ---
 
 ###Downloading mods
-If you want to *download amd apply mods*, check out the [mod folder](https://github.com/Zerthox/ClearVision/tree/master/mods) in the repo.
+If you want to *download and apply mods*, check out the [mod folder](https://github.com/Zerthox/ClearVision/tree/master/mods) in the repo.
 After you found a mod you want to install, decide where you want the mod to be installed:
 ####WAY 1: ClearVision theme file
 1. Copy the CSS of the mod
