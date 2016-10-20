@@ -1,6 +1,11 @@
 In addition to the theme itself there are several smaller and larger mods available for ClearVision.
 
 ---
+###List of mods
+| Name | Author | Description | Link |
+|---|---|---|---|
+| Lightify | Zerthox | Makes light version really light (Reverts back to old version) | [Lightify.css](https://github.com/Zerthox/ClearVision/blob/master/mods/Lightify.css) |
+---
 
 ###Submitting mods
 If you want to *submit new mods*, join the ClearVision Discord server:
