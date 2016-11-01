@@ -5,6 +5,7 @@ In addition to the theme itself there are several smaller and larger mods availa
 | Name | Author | Description | Link |
 |---|---|---|---|
 | BlurBG | Zerthox | Blurs app & backdrop background image | [BlurBG.css](https://github.com/Zerthox/ClearVision/blob/master/mods/BlurBG.css) |
+| Clean Status Picker | Zerthox | Remove unnecessary help texts from status picker | [CleanStatusPicker.css](https://github.com/Zerthox/ClearVision/blob/master/mods/CleanStatusPicker.css) |
 | Lightify | Zerthox | Makes light version really light<br> (Reverts back to old version) | [Lightify.css](https://github.com/Zerthox/ClearVision/blob/master/mods/Lightify.css) |
 | No Loading Animations | Zerthox | Removes ClearVision start up animations | [NoLoadingAnimations.css](https://github.com/Zerthox/ClearVision/blob/master/mods/NoLoadingAnimations.css) |
 | Remove Shadows | Zerthox | Removes Shadows behind avatars & guilds | [RemoveShadows.css](https://github.com/Zerthox/ClearVision/blob/master/mods/RemoveShadows.css) |
