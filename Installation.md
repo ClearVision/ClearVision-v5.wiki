@@ -17,7 +17,7 @@ Those links automatically download the according theme files.
 - [Download Sapphire](https://betterdiscord.net/ghdl?id=237)
 
 ####WAY 2: Downloading from Github releases
-Go to the [Latest Github release](https://github.com/Zerthox/ClearVision/releases) and download the theme you want to have.
+Go to the [Latest Github release](https://github.com/Zerthox/ClearVision/releases/tag/4.0.0) and download the theme you want to have.
   
 ####WAY 3: Saving the raw file from Github
 Go to the [theme folder](https://github.com/Zerthox/ClearVision/tree/master/themes) in the [Github repo](https://github.com/Zerthox/ClearVision), click on the `Raw` button, then right click and hit "Save as..."
