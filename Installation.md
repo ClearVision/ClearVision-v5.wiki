@@ -15,6 +15,8 @@ Those links automatically download the according theme files.
 - [Download Emerald](https://betterdiscord.net/ghdl?id=235)
 - [Download Ruby](https://betterdiscord.net/ghdl?id=236)
 - [Download Sapphire](https://betterdiscord.net/ghdl?id=237)
+- [Download Halloween](https://betterdiscord.net/ghdl?id=350)
+- [Download Winter](https://betterdiscord.net/ghdl?id=445)
 
 ####WAY 2: Downloading from Github releases
 Go to the [Latest Github release](https://github.com/Zerthox/ClearVision/releases) and download the theme you want to have.
