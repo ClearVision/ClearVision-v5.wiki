@@ -12,7 +12,8 @@ If you want to know more about mods, visit the according wiki page: [Mods](wiki/
 ---
 
 ###ClearVision Discord server
-For *update notificaions* and *theme support* join the official ClearVision Discord server:
+For *update notificaions* and *theme support* join the official ClearVision Discord server.
+More information on the [Discord server Wiki page](wiki/Discord-server).
 
 **ClearVision Discord server: [Click to join!](https://discord.gg/HmVKer8)**
 
