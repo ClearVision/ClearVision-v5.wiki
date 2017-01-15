@@ -7,6 +7,8 @@ It should be pretty easy to find if you use a programm like [Sublime](https://ww
 :root {
     --main-color: #2780e6;
     --hover-color: #1e63b3;
+    --background-blur: 0px;
+    --background-brightness: 100%;
 }
 ```
 
@@ -43,10 +45,35 @@ body::after,
 
 ###2.b) Changing the background image
 Change the image link to change the background image of the theme.  
-Make sure the link starts with `https://` instead of `http://`.  
+Make sure the link starts with `https://` instead of `http://` and ends with an image file extension like `.png` or `.jpg`.  
 *(You can use [Imgur](https://imgur.com) if your image hosting service doesnt support HTTPS connections)*
 ```
     background-image: url(https://i.imgur.com/yourimagehere.png) !important;
 ```
 
 ---
+
+##3. Adjusting background image filters
+###3.a) Locating `:root`
+Open the `.theme.css` file you downloaded and locate `:root`.  
+*(If you did not download the theme file yet, visit the [Installation Wiki page](Installation) to learn how to install)*  
+It should be pretty easy to find if you use a programm like [Sublime](https://www.sublimetext.com) or [Notepad++](https://notepad-plus-plus.org).
+```css
+:root {
+    --main-color: #2780e6;
+    --hover-color: #1e63b3;
+    --background-blur: 0px;
+    --background-brightness: 100%;
+}
+```
+
+###3.b) Changing the filters
+Change the filter values to blur or darken/lighten the background of the theme.  
+Blur allows length values.  
+*(Examples: `0px` is no blur, `10px` is a lot of blur)*  
+Brightness allows percentage values.  
+*(Examples: `0%` is completetly black, `100%` is normal brightness, `200%` is 2x brighter than original)*
+```
+    --background-blur: 3px;
+    --background-brightness: 70%;
+```
