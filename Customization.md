@@ -77,3 +77,5 @@ Brightness allows percentage values.
     --background-blur: 3px;
     --background-brightness: 70%;
 ```
+
+---
