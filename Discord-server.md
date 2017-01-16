@@ -3,3 +3,5 @@ Donators get access to *donator only chat* and *ClearVision BETA pre-releases* t
 Additionally Donators & Theme testers can test and give feedback about *new WIP themes*.  
 
 **ClearVision Discord server: [Click to join!](https://discord.gg/HmVKer8)**
+
+---
