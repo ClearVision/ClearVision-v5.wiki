@@ -8,6 +8,7 @@ In addition to the theme itself there are several smaller and larger mods availa
 | Lightify | Zerthox | Makes light version really light<br> (Reverts back to old version) | [Lightify.css](https://github.com/Zerthox/ClearVision/blob/master/mods/Lightify.css) |
 | No Loading Animations | Zerthox | Removes ClearVision start up animations | [NoLoadingAnimations.css](https://github.com/Zerthox/ClearVision/blob/master/mods/NoLoadingAnimations.css) |
 | Remove Shadows | Zerthox | Removes Shadows behind avatars & guilds | [RemoveShadows.css](https://github.com/Zerthox/ClearVision/blob/master/mods/RemoveShadows.css) |
+| Smooth Backgrounds | Zerthox | Make the background really clear & more smooth | [SmoothBackgrounds.css](https://github.com/Zerthox/ClearVision/blob/master/mods/SmoothBackgrounds.css) |
 
 ---
 
