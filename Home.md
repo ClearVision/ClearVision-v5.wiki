@@ -1,4 +1,4 @@
-#Welcome to the ClearVision wiki!
+# Welcome to the ClearVision wiki!
 
 **ClearVision** is a series of Discord themes providing a **modern new look** for your Discord client.  
 Allowing **easy customization** of color accent and background image it is one of the best themes you will find for Discord.
@@ -11,7 +11,7 @@ If you want to know more about mods, visit the according wiki page: [Mods](wiki/
 
 ---
 
-###ClearVision Discord server
+### ClearVision Discord server
 For *update notificaions* and *theme support* join the official ClearVision Discord server.
 More information on the [Discord server Wiki page](wiki/Discord-server).
 
@@ -19,7 +19,7 @@ More information on the [Discord server Wiki page](wiki/Discord-server).
 
 ---
 
-###Donations
+### Donations
 I spend hours working voluntarily on my themes every day.  
 Donations help me to keep up my work and constantly update, improve and optimize my themes.  
 Donators get access to *donator only chat* and *ClearVision BETA pre-releases* on my [Discord server](https://discord.gg/FtYVPky).  
