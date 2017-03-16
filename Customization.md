@@ -1,5 +1,5 @@
-##1. Changing the color accent
-###1.a) Locating `:root`
+## 1. Changing the color accent
+### 1.a) Locating `:root`
 Open the `.theme.css` file you downloaded and locate `:root`.  
 *(If you did not download the theme file yet, visit the [Installation Wiki page](Installation) to learn how to install)*  
 It should be pretty easy to find if you use a programm like [Sublime](https://www.sublimetext.com) or [Notepad++](https://notepad-plus-plus.org).
@@ -12,7 +12,7 @@ It should be pretty easy to find if you use a programm like [Sublime](https://ww
 }
 ```
 
-###1.b) Changing Colors
+### 1.b) Changing Colors
 Change both color values to change the color accent of the theme.  
 You can use hex, rgb(a) or hsl(a) color values.  
 *(I suggest using this tool to pick your colors: http://www.hexcolortool.com)*
@@ -23,8 +23,8 @@ You can use hex, rgb(a) or hsl(a) color values.
 
 ---
 
-##2. Changing the background image
-###2.a) Locating the background image link
+## 2. Changing the background image
+### 2.a) Locating the background image link
 Open the `.theme.css` file you downloaded and locate the background image link.  
 *(If you did not download the theme file yet, visit the [Installation Wiki page](Installation) to learn how to install)*  
 It should be pretty easy to find if you use a programm like [Sublime](https://www.sublimetext.com) or [Notepad++](https://notepad-plus-plus.org).
@@ -43,7 +43,7 @@ body::after,
 }
 ```
 
-###2.b) Changing the background image
+### 2.b) Changing the background image
 Change the image link to change the background image of the theme.  
 Make sure the link starts with `https://` instead of `http://` and ends with an image file extension like `.png` or `.jpg`.  
 *(You can use [Imgur](https://imgur.com) if your image hosting service doesnt support HTTPS connections)*
@@ -53,8 +53,8 @@ Make sure the link starts with `https://` instead of `http://` and ends with an 
 
 ---
 
-##3. Adjusting background image filters
-###3.a) Locating `:root`
+## 3. Adjusting background image filters
+### 3.a) Locating `:root`
 Open the `.theme.css` file you downloaded and locate `:root`.  
 *(If you did not download the theme file yet, visit the [Installation Wiki page](Installation) to learn how to install)*  
 It should be pretty easy to find if you use a programm like [Sublime](https://www.sublimetext.com) or [Notepad++](https://notepad-plus-plus.org).
@@ -67,7 +67,7 @@ It should be pretty easy to find if you use a programm like [Sublime](https://ww
 }
 ```
 
-###3.b) Changing the filters
+### 3.b) Changing the filters
 Change the filter values to blur or darken/lighten the background of the theme.  
 Blur allows length values.  
 *(Examples: `0px` is no blur, `10px` is a lot of blur)*  
