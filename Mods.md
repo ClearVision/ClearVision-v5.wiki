@@ -1,7 +1,7 @@
 In addition to the theme itself there are several smaller and larger mods available for ClearVision.
 
 ---
-###List of mods
+### List of mods
 | Name | Author | Description | Link |
 |---|---|---|---|
 | Clean Status Picker | Zerthox | Remove unnecessary help texts from status picker | [CleanStatusPicker.css](https://github.com/Zerthox/ClearVision/blob/master/mods/CleanStatusPicker.css) |
@@ -12,7 +12,7 @@ In addition to the theme itself there are several smaller and larger mods availa
 
 ---
 
-###Submitting mods
+### Submitting mods
 If you want to *submit new mods*, join the ClearVision Discord server and message an Admin.    
 After the Admins has looked over your CSS and approved the mod, it will be uploaded to the mod folder, added to the wiki and you will recieve the `CSS Dev` role.
 
@@ -20,10 +20,10 @@ After the Admins has looked over your CSS and approved the mod, it will be uploa
 
 ---
 
-###Downloading mods
+### Downloading mods
 If you want to *download and apply mods*, check out the [mod folder](https://github.com/Zerthox/ClearVision/tree/master/mods) in the repo.
 After you found a mod you want to install, decide where you want the mod to be installed:
-####WAY 1: ClearVision theme file
+#### WAY 1: ClearVision theme file
 1. Copy the CSS of the mod
 2. Open your theme folder *(If you dont know how, you can find it on the [Installation wiki page](Installation#3-installing-the-theme))*
 3. Open the ClearVision theme file
@@ -31,7 +31,7 @@ After you found a mod you want to install, decide where you want the mod to be i
 
 *WARNING: mods will no longer apply if you change theme!*
 
-####WAY 2: Custom CSS editor
+#### WAY 2: Custom CSS editor
 1. Copy the CSS of the mod
 2. Open Discord 
 3. Open your user settings
