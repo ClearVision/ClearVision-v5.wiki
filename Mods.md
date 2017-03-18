@@ -7,7 +7,7 @@ In addition to the theme itself there are several smaller and larger mods availa
 | Clean Status Picker | Zerthox | Remove unnecessary help texts from status picker | [CleanStatusPicker.css](https://github.com/Zerthox/ClearVision/blob/master/mods/CleanStatusPicker.css) |
 | Lightify | Zerthox | Makes light version really light<br> (Reverts back to old version) | [Lightify.css](https://github.com/Zerthox/ClearVision/blob/master/mods/Lightify.css) |
 | No Loading Animations | Zerthox | Removes ClearVision start up animations | [NoLoadingAnimations.css](https://github.com/Zerthox/ClearVision/blob/master/mods/NoLoadingAnimations.css) |
-| No Nitro Marks | Zerthox | Remove the ClearVision Nitro user marks | [NoNitroMarks.css](https://github.com/Zerthox/ClearVision/blob/master/mods/NoNitroMarks.css) |
+| No Nitro Marks | Zerthox | Removes ClearVision Nitro user marks | [NoNitroMarks.css](https://github.com/Zerthox/ClearVision/blob/master/mods/NoNitroMarks.css) |
 | Remove Shadows | Zerthox | Removes Shadows behind avatars & guilds | [RemoveShadows.css](https://github.com/Zerthox/ClearVision/blob/master/mods/RemoveShadows.css) |
 | Smooth Backgrounds | Zerthox | Make the background really clear & more smooth | [SmoothBackgrounds.css](https://github.com/Zerthox/ClearVision/blob/master/mods/SmoothBackgrounds.css) |
 
