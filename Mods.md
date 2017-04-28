@@ -29,7 +29,7 @@ After the Admins has looked over your CSS and approved the mod, it will be uploa
 4. Paste the following after it: `@import url();`
 5. Copy the link to the mods CSS
 6. Paste the link between the two brackets  
-Now it should look like this (Mod name replaced with `[...]`):
+Now it should look like this (In this example the mod name is replaced with `[...]`):
 ```css
 @import url(https://gitcdn.xyz/repo/Zerthox/ClearVision/master/css/ClearVision_v5.min.css);
 @import url(https://gitcdn.xyz/repo/Zerthox/ClearVision/master/mods/[...].css);
