@@ -4,8 +4,8 @@ In addition to the theme itself there are several smaller and larger mods availa
 ### List of mods
 | Name | Author | Description | Link |
 |---|---|---|---|
-| Clean Status Picker | [Hebgbs](https://github.com/Hebgbs) | Black text and objects where it is otherwise difficult to see with brighter colours | [ContrastImprovements.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/ContrastImprovements.css) |
-| Contrast Improvments | [Zerthox](https://github.com/Zerthox) | Remove unnecessary help texts from status picker | [CleanStatusPicker.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/CleanStatusPicker.css) |
+| Contrast Improvements | [Hebgbs](https://github.com/Hebgbs) | Black text and objects where it is otherwise difficult to see with brighter colours | [ContrastImprovements.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/ContrastImprovements.css) |
+| Clean Status Picker | [Zerthox](https://github.com/Zerthox) | Remove unnecessary help texts from status picker | [CleanStatusPicker.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/CleanStatusPicker.css) |
 | Lightify | [Zerthox](https://github.com/Zerthox)| Make light version really light<br> (Reverts back to old version) | [Lightify.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/Lightify.css) |
 | No Loading Animations | [Zerthox](https://github.com/Zerthox)| Remove ClearVision start up animations | [NoLoadingAnimations.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/NoLoadingAnimations.css) |
 | No Nitro Marks | [Zerthox](https://github.com/Zerthox)| Remove ClearVision Nitro user marks | [NoNitroMarks.css](https://gitcdn.xyz/cdn//ClearVision/master/mods/NoNitroMarks.css) |
