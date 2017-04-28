@@ -31,7 +31,7 @@ After the Admins has looked over your CSS and approved the mod, it will be uploa
 6. Paste the link between the two brackets  
 Now it should look like this (Mod name replaced with `[...]`):
 ```css
-@import url(https://gitcdn.xyz/repo/Zerthox/ClearVision/master/css/ClearVision_v5.min.css););
+@import url(https://gitcdn.xyz/repo/Zerthox/ClearVision/master/css/ClearVision_v5.min.css);
 @import url(https://gitcdn.xyz/repo/Zerthox/ClearVision/master/mods/[...].css);
 ```
 7. Save the file and reload Discord
