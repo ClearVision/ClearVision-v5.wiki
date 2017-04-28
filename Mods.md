@@ -2,7 +2,7 @@ In addition to the theme itself there are several smaller and larger mods availa
 
 ---
 ### List of mods
-| Name | Author | Description | Link |
+| Name | Author | Description | CSS Link |
 |---|---|---|---|
 | Contrast Improvements | [Hebgbs](https://github.com/Hebgbs) | Black text and objects where it is otherwise difficult to see with brighter colours | [ContrastImprovements.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/ContrastImprovements.css) |
 | Clean Status Picker | [Zerthox](https://github.com/Zerthox) | Remove unnecessary help texts from status picker | [CleanStatusPicker.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/CleanStatusPicker.css) |
@@ -25,7 +25,10 @@ After the Admins has looked over your CSS and approved the mod, it will be uploa
 ### Downloading mods
 1. Open your theme folder *(If you dont know how, you can find it on the [Installation wiki page](Installation#3-installing-the-theme))*
 2. Open the ClearVision theme file
-3. Find the line that looks like this `@import url(https://gitcdn.xyz/repo/Zerthox/ClearVision/master/css/ClearVision_v5.min.css);`
+3. Find the line that looks like this:
+```css
+@import url(https://gitcdn.xyz/repo/Zerthox/ClearVision/master/css/ClearVision_v5.min.css);
+```
 4. Paste the following after it: `@import url();`
 5. Copy the link to the mods CSS
 6. Paste the link between the two brackets  
