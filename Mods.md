@@ -5,6 +5,7 @@ In addition to the theme itself there are several smaller and larger mods availa
 | Name | Author | Description | CSS Link |
 |---|---|---|---|
 | Contrast Improvements | [Hebgbs](https://github.com/Hebgbs) | Black text and objects where it is otherwise difficult to see with brighter colours | [ContrastImprovements.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/ContrastImprovements.css) |
+| Eclipsing Avatars | [Hebgbs](https://github.com/Hebgbs) | User status enhancer to make avatars fit in with a lunar-style theme | [EclipsingAvatars.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/EclipsingAvatars.css) |
 | Clean Status Picker | [Zerthox](https://github.com/Zerthox) | Remove unnecessary help texts from status picker | [CleanStatusPicker.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/CleanStatusPicker.css) |
 | Lightify | [Zerthox](https://github.com/Zerthox)| Make light version really light<br> (Reverts back to old version) | [Lightify.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/Lightify.css) |
 | No Loading Animations | [Zerthox](https://github.com/Zerthox)| Remove ClearVision start up animations | [NoLoadingAnimations.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/NoLoadingAnimations.css) |
