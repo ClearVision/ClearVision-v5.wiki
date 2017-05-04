@@ -10,7 +10,7 @@ In addition to the theme itself there are several smaller and larger mods availa
 | Lightify | [Zerthox](https://github.com/Zerthox)| Make light version really light<br> (Reverts back to old version) | [Lightify.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/Lightify.css) |
 | No Loading Animations | [Zerthox](https://github.com/Zerthox)| Remove ClearVision start up animations | [NoLoadingAnimations.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/NoLoadingAnimations.css) |
 | No Nitro Marks | [Zerthox](https://github.com/Zerthox)| Remove ClearVision Nitro user marks | [NoNitroMarks.css](https://gitcdn.xyz/cdn//ClearVision/master/mods/NoNitroMarks.css) |
-| Remove Shadows | [Zerthox](https://github.com/Zerthox)| Remove Shadows behind avatars & guilds | [RemoveShadows.css](https:/gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/RemoveShadows.css) |
+| Remove Shadows | [Zerthox](https://github.com/Zerthox)| Remove Shadows behind avatars & guilds | [RemoveShadows.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/RemoveShadows.css) |
 | Smooth Backgrounds | [Zerthox](https://github.com/Zerthox)| Make the background really clear & more smooth | [SmoothBackgrounds.css](https://gitcdn.xyz/cdn/Zerthox/ClearVision/master/mods/SmoothBackgrounds.css) |
 
 ---
