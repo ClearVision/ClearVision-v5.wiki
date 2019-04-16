@@ -1,4 +1,4 @@
-### 1. Downloading BandagedBetterDiscord
+### 1. Installing BandagedBetterDiscord
 You can download BandagedBD from [betterdiscord.net](https://betterdiscord.net).
 
 If you have any questions regarding the BandagedBD Installation or BetterDiscord in general, check [0x71.cc](https://0x71.cc/bd/guide) or join one of the two BetterDiscord Discord servers: [BetterDiscord](https://discord.gg/0Tmfo5ZbORCRqbAd), [BetterDiscord2](https://discord.gg/2HScm8j).
