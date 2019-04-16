@@ -1,15 +1,14 @@
-### 1. Downloading BetterDiscord
-The installation is different depending on which operating system you are on.  
-I recommend the [BetterDiscord Wiki](https://github.com/Jiiks/BetterDiscordApp/wiki) and [BetterDocs](https://betterdocs.net) for instructions.  
+### 1. Downloading BandagedBetterDiscord
+You can download BandagedBD from [betterdiscord.net](https://betterdiscord.net).
 
-If you have any questions, join the [BetterDiscord Discord server](https://discord.gg/0Tmfo5ZbORCRqbAd).
+If you have any questions regarding the BandagedBD Installation or BetterDiscord in general, check [0x71.cc](https://0x71.cc/bd/guide) or join one of the two BetterDiscord Discord servers: [BetterDiscord](https://discord.gg/0Tmfo5ZbORCRqbAd), [BetterDiscord2](https://discord.gg/2HScm8j).
 
 ---
 
 ### 2. Downloading the theme file
 There are multiple ways of downloading the theme file.
 #### WAY 1: Using the direct BetterDiscord download link
-Those links automatically download the according theme files.
+The following links automatically download the according theme files:
 - [Download Amber](https://betterdiscord.net/ghdl?id=233)
 - [Download Amethyst](https://betterdiscord.net/ghdl?id=234)
 - [Download Emerald](https://betterdiscord.net/ghdl?id=235)
@@ -18,18 +17,18 @@ Those links automatically download the according theme files.
 - [Download Halloween](https://betterdiscord.net/ghdl?id=350)
 - [Download Winter](https://betterdiscord.net/ghdl?id=445)
 
-#### WAY 2: Downloading from Github releases
-Go to the [Latest Github release](https://github.com/Zerthox/ClearVision/releases) and download the theme you want to have.
+#### WAY 2: Downloading from GitHub releases
+Go to the [Latest GitHub release](https://github.com/Zerthox/ClearVision/releases) and download the theme you want to have.
   
-#### WAY 3: Saving the raw file from Github
-Go to the [theme folder](https://github.com/Zerthox/ClearVision/tree/master/themes) in the [Github repo](https://github.com/Zerthox/ClearVision), click on the `Raw` button, then right click and hit "Save as..."
+#### WAY 3: Saving the raw file from GitHub
+Go to the [theme folder](https://github.com/Zerthox/ClearVision/tree/master/themes) in the [GitHub repo](https://github.com/Zerthox/ClearVision), click on the `Raw` button, then right click and hit "Save as..."
 
 ---
 
 ### 3. Installing the theme
 Move the `.theme.css`to your BetterDiscord theme folder:
 - Windows: `%appdata%\betterdiscord\themes\`
-- Mac: `~/Library/Preferences/BetterDiscord/themes`
+- MacOS: `~/Library/Preferences/BetterDiscord/themes`
 
 If you have no idea how to open the according directory:
 
@@ -42,11 +41,8 @@ If you have no idea how to open the according directory:
 ---
 
 ### 4. Enabling the theme
-Make sure the theme file is placed in the correct folder and the file extension is `.theme.css`  
+Make sure the theme file is placed in the correct folder and the file extension is `.theme.css`.  
 *(If you dont have "Show file extensions" enabled it will only show `.theme`!)*
-
-Now head back to Discord and restart it.  
-*(Instead of restarting the whole programm you can reload using `Ctrl` + `R`)*
 
 Head to the themes tab and check the checkbox next to the theme you just installed!  
 *(Now that you have the theme installed, you can read the [Customization Wiki page](Customization) and customize your theme)*
