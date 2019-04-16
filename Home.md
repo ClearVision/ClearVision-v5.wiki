@@ -1,6 +1,6 @@
 # Welcome to the ClearVision wiki!
 
-**ClearVision** is a series of Discord themes providing a **modern new look** for your Discord client and allowing **easy customization** of color accent and background image.
+**ClearVision** is a series of Discord themes providing a **new look** for your Discord client and allowing **easy customization** of color accent and background image.
 
 If you have no idea how to install, visit the according wiki page: [Installation](wiki/Installation)
   
